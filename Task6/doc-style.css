@@ -1,0 +1,300 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f4f6fb;
+    color: #252b42;
+    line-height: 1.7;
+}
+
+/* Header */
+
+.header {
+    background: #171d36;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.logo i {
+    color: #a78bfa;
+    font-size: 28px;
+}
+
+.back-btn {
+    text-decoration: none;
+    background: #635bdb;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: #5148c6;
+}
+
+/* Main Container */
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+/* Hero */
+
+.hero {
+    background: linear-gradient(120deg, #625bdb, #8b5cf6);
+    color: white;
+    padding: 45px;
+    border-radius: 18px;
+    margin-bottom: 30px;
+    position: relative;
+    overflow: hidden;
+}
+
+.tag {
+    background: #ffffff25;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 11px;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+.hero h1 {
+    font-size: 34px;
+    margin: 20px 0 10px;
+}
+
+.hero p {
+    color: #e8e5ff;
+    font-size: 15px;
+}
+
+.hero-icon {
+    position: absolute;
+    right: 50px;
+    top: 50px;
+    font-size: 100px;
+    color: #ffffff30;
+}
+
+/* Documentation Cards */
+
+.documentation {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.doc-card {
+    background: white;
+    padding: 28px;
+    border-radius: 14px;
+    border: 1px solid #e8ebf3;
+    box-shadow: 0 5px 20px #18204408;
+    transition: 0.3s;
+}
+
+.doc-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px #18204412;
+}
+
+.doc-card h2 {
+    font-size: 18px;
+    margin-bottom: 18px;
+    color: #302f50;
+}
+
+.doc-card h2 i {
+    color: #625bdb;
+    margin-right: 10px;
+}
+
+.doc-card p {
+    color: #707991;
+    font-size: 14px;
+}
+
+.doc-card ul {
+    padding-left: 22px;
+    color: #707991;
+    font-size: 14px;
+}
+
+.doc-card li {
+    margin-bottom: 7px;
+}
+
+/* Technologies */
+
+.tech-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.tech-list span {
+    background: #eeecff;
+    color: #625bdb;
+    padding: 7px 12px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Screenshots */
+
+.screenshot-note {
+    margin-bottom: 20px;
+}
+
+.upload-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.upload-card {
+    padding: 18px;
+    border: 1px dashed #b9b4ed;
+    border-radius: 12px;
+    background: #fafaff;
+}
+
+.upload-card label {
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    color: #625bdb;
+    margin-bottom: 12px;
+}
+
+.upload-card input {
+    width: 100%;
+    margin-bottom: 15px;
+    font-size: 13px;
+}
+
+.upload-card img {
+    display: none;
+    width: 100%;
+    max-height: 350px;
+    object-fit: contain;
+    border-radius: 8px;
+    background: #eef0f7;
+    margin-bottom: 12px;
+}
+
+.upload-card p {
+    font-size: 12px;
+}
+
+.small-note {
+    font-size: 12px !important;
+    margin-top: 15px;
+}
+
+/* Reflection */
+
+.reflection {
+    background: #eae8ff;
+    color: #48419d;
+    padding: 30px;
+    margin-top: 30px;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.reflection > i {
+    font-size: 30px;
+    color: #625bdb;
+}
+
+.reflection h2 {
+    margin: 10px 0;
+}
+
+.reflection p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 30px 10px;
+    margin-top: 30px;
+    border-top: 1px solid #e3e6f0;
+    color: #8b92a7;
+    font-size: 12px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 750px) {
+    .documentation {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 30px;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .hero-icon {
+        display: none;
+    }
+
+    .header {
+        padding: 18px 5%;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .container {
+        width: 94%;
+    }
+}
+
+@media (max-width: 450px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .doc-card {
+        padding: 20px;
+    }
+}
