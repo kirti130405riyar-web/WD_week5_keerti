@@ -1,0 +1,346 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7fb;
+    color: #263247;
+    line-height: 1.6;
+}
+
+/* Header and Navigation */
+
+.header {
+    background-color: #172554;
+    color: white;
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo h2 {
+    font-size: 25px;
+}
+
+.logo span {
+    color: #60a5fa;
+}
+
+.navbar {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #60a5fa;
+}
+
+/* Main Container */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+/* Welcome Section */
+
+.welcome-section {
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    color: white;
+    padding: 35px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.welcome-section h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.welcome-section p {
+    color: #dbeafe;
+}
+
+.primary-link {
+    background-color: white;
+    color: #1e3a8a;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.primary-link:hover {
+    background-color: #dbeafe;
+}
+
+/* Dashboard Cards */
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+    border-left: 5px solid #2563eb;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.10);
+}
+
+.card h3 {
+    color: #64748b;
+    font-size: 16px;
+}
+
+.card-number {
+    font-size: 30px;
+    font-weight: bold;
+    color: #1e3a8a;
+    margin: 10px 0;
+}
+
+.card span {
+    font-size: 13px;
+    color: #64748b;
+}
+
+/* Content Sections */
+
+.content-box {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+.section-heading h2,
+.about-section h2 {
+    color: #1e3a8a;
+    margin-bottom: 8px;
+}
+
+.section-heading p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* Student Form */
+
+#studentForm {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-weight: bold;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: 2px solid #93c5fd;
+    border-color: #2563eb;
+}
+
+.form-buttons {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 12px;
+}
+
+button {
+    padding: 12px 20px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+.reset-btn {
+    background-color: #64748b;
+}
+
+.reset-btn:hover {
+    background-color: #475569;
+}
+
+/* Search Box */
+
+.search-box {
+    margin-bottom: 20px;
+}
+
+/* Student Records Table */
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+thead {
+    background-color: #dbeafe;
+    color: #1e3a8a;
+}
+
+th, td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+.edit-btn {
+    background-color: #16a34a;
+    margin: 3px;
+}
+
+.delete-btn {
+    background-color: #dc2626;
+    margin: 3px;
+}
+
+/* About Section */
+
+.about-section p {
+    color: #64748b;
+}
+
+/* Footer */
+
+.footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 40px;
+}
+
+.footer p {
+    font-size: 14px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navbar {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome-section {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    #studentForm {
+        grid-template-columns: 1fr;
+    }
+
+    .form-buttons {
+        flex-wrap: wrap;
+    }
+
+    .welcome-section h1 {
+        font-size: 23px;
+    }
+
+    .content-box {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 95%;
+    }
+
+    .welcome-section {
+        padding: 22px;
+    }
+
+    .navbar a {
+        font-size: 13px;
+    }
+
+    .form-buttons button {
+        width: 100%;
+    }
+}
