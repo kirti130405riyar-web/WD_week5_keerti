@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudentHub | Student Management System</title>
+
+ <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+    <div class="app-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <span>StudentHub</span>
+        </div>
+
+        <p class="menu-heading">MAIN MENU</p>
+
+        <nav>
+            <a href="#home" class="nav-link active">
+                <i class="fa-solid fa-house"></i> Dashboard
+            </a>
+
+            <a href="#addStudent" class="nav-link">
+                <i class="fa-solid fa-user-plus"></i> Add Student
+            </a>
+
+            <a href="#records" class="nav-link">
+                <i class="fa-solid fa-users"></i> Student Records
+            </a>
+
+            <a href="#about" class="nav-link">
+                <i class="fa-solid fa-circle-info"></i> About Project
+            </a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <i class="fa-solid fa-code"></i>
+            <p>Student Management System</p>
+            <small>HTML • CSS • JavaScript</small>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Header -->
+        <header class="topbar">
+            <div>
+                <h2>Student Management System</h2>
+                <p>Manage student records easily and efficiently.</p>
+            </div>
+
+            <div class="admin-profile">
+                <div class="profile-icon">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+                <span>Admin</span>
+            </div>
+        </header>
+
+        <!-- Dashboard -->
+        <section id="home">
+
+            <div class="welcome-banner">
+                <div>
+                    <span class="welcome-label">WELCOME TO STUDENTHUB</span>
+                    <h1>Manage Students Smarter!</h1>
+                    <p>Keep all student records organized in one place.</p>
+                    <a href="#addStudent" class="banner-btn">
+                        Add New Student <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="banner-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+            </div>
+
+            <!-- Dashboard Cards -->
+            <div class="stats-container">
+
+                <div class="stat-card">
+                    <div class="stat-icon purple">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+                    <div>
+                        <p>Total Students</p>
+                        <h2 id="totalCount">0</h2>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon blue">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <div>
+                        <p>Average Marks</p>
+                        <h2 id="averageMarks">0%</h2>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon green">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+                    <div>
+                        <p>Students Passed</p>
+                        <h2 id="passedCount">0</h2>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Add / Edit Student Form -->
+        <section id="addStudent" class="content-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2 id="formHeading">Add New Student</h2>
+                    <p>Enter student information below.</p>
+                </div>
+                <div class="heading-icon">
+                    <i class="fa-solid fa-user-pen"></i>
+                </div>
+            </div>
+
+            <div class="form-card">
+
+                <form id="studentForm">
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+                            <label for="name">Student Name</label>
+                            <input type="text"
+                                   id="name"
+                                   placeholder="Enter student name"
+                                   required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="roll">Roll Number</label>
+                            <input type="text"
+                                   id="roll"
+                                   placeholder="Enter roll number"
+                                   required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="course">Course</label>
+                            <select id="course" required>
+                                <option value="">Select Course</option>
+                                <option value="BCA">BCA</option>
+                                <option value="B.Tech">B.Tech</option>
+                                <option value="MCA">MCA</option>
+                                <option value="BBA">BBA</option>
+                                <option value="BA">BA</option>
+                                <option value="B.Com">B.Com</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="marks">Marks (Out of 100)</label>
+                            <input type="number"
+                                   id="marks"
+                                   placeholder="Enter marks"
+                                   min="0"
+                                   max="100"
+                                   required>
+                        </div>
+
+                    </div>
+
+                    <div class="form-buttons">
+                        <button type="submit" id="submitBtn" class="primary-btn">
+                            <i class="fa-solid fa-plus"></i> Add Student
+                        </button>
+
+                        <button type="reset" id="resetBtn" class="secondary-btn">
+                            <i class="fa-solid fa-rotate-left"></i> Reset
+                        </button>
+                    </div>
+
+                </form>
+            </div>
+
+        </section>
+
+        <!-- Student Records -->
+        <section id="records" class="content-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Student Records</h2>
+                    <p>View, search, edit and delete student details.</p>
+                </div>
+                <div class="heading-icon">
+                    <i class="fa-solid fa-database"></i>
+                </div>
+            </div>
+
+            <div class="records-card">
+
+                <div class="records-toolbar">
+                    <div class="search-box">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text"
+                               id="search"
+                               placeholder="Search by name, roll or course...">
+                    </div>
+
+                    <span class="record-count">
+                        Total Records: <strong id="totalStudents">0</strong>
+                    </span>
+                </div>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Roll Number</th>
+                                <th>Course</th>
+                                <th>Marks</th>
+                                <th>Percentage</th>
+                                <th>Result</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="studentList">
+                            <!-- Student records are added using JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- About Project -->
+        <section id="about" class="content-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>About StudentHub</h2>
+                    <p>Information about this project.</p>
+                </div>
+                <div class="heading-icon">
+                    <i class="fa-solid fa-circle-info"></i>
+                </div>
+            </div>
+
+            <div class="about-card">
+                <div class="about-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+
+                <h3>Student Management System</h3>
+
+                <p>
+                    StudentHub is a web-based application designed to manage
+                    student information in a simple and organized way.
+                    It allows users to add, update, search and delete student
+                    records while calculating marks and results automatically.
+                </p>
+
+                <div class="technology-tags">
+                    <span><i class="fa-brands fa-html5"></i> HTML5</span>
+                    <span><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+                    <span><i class="fa-brands fa-js"></i> JavaScript</span>
+                    <span><i class="fa-solid fa-database"></i> Local Storage</span>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>© 2026 StudentHub | Student Management System</p>
+            <p>Designed with <i class="fa-solid fa-heart"></i> using HTML, CSS & JavaScript</p>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
