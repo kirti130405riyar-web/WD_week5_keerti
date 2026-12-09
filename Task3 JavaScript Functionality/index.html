@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudentHub - Student Management System</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2>🎓 StudentHub</h2>
+
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#studentFormSection">Add Student</a>
+            <a href="#records">Student Records</a>
+            <a href="#about">About Project</a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <p>Student Management System</p>
+            <small>HTML | CSS | JavaScript</small>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header>
+            <div>
+                <h1>Student Management System</h1>
+                <p>Manage student records efficiently.</p>
+            </div>
+
+            <span class="admin">👤 Admin</span>
+        </header>
+
+        <!-- Dashboard -->
+        <section id="dashboard">
+
+            <div class="welcome">
+                <h2>Welcome to StudentHub!</h2>
+                <p>Add, update, search and manage student records.</p>
+                <a href="#studentFormSection" class="welcome-btn">
+                    Add New Student
+                </a>
+            </div>
+
+            <div class="stats">
+
+                <div class="stat-card">
+                    <p>Total Students</p>
+                    <h2 id="totalCount">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Average Marks</p>
+                    <h2 id="averageMarks">0%</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Students Passed</p>
+                    <h2 id="passedCount">0</h2>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Student Form -->
+        <section id="studentFormSection">
+
+            <div class="section-heading">
+                <h2 id="formHeading">Add New Student</h2>
+                <p>Enter student information below.</p>
+            </div>
+
+            <div class="card">
+
+                <div id="statusMessage" class="message"></div>
+
+                <form id="studentForm">
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+                            <label for="name">Student Name</label>
+                            <input type="text"
+                                   id="name"
+                                   placeholder="Enter student name"
+                                   required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="roll">Roll Number</label>
+                            <input type="text"
+                                   id="roll"
+                                   placeholder="Enter roll number"
+                                   required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="course">Course</label>
+                            <select id="course" required>
+                                <option value="">Select Course</option>
+                                <option value="BCA">BCA</option>
+                                <option value="B.Tech">B.Tech</option>
+                                <option value="MCA">MCA</option>
+                                <option value="BBA">BBA</option>
+                                <option value="B.Com">B.Com</option>
+                                <option value="BA">BA</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="marks">Marks (0-100)</label>
+                            <input type="number"
+                                   id="marks"
+                                   min="0"
+                                   max="100"
+                                   placeholder="Enter marks"
+                                   required>
+                        </div>
+
+                    </div>
+
+                    <div class="buttons">
+                        <button type="submit" id="submitBtn">
+                            Add Student
+                        </button>
+
+                        <button type="reset" class="reset-btn">
+                            Reset
+                        </button>
+                    </div>
+
+                </form>
+
+            </div>
+        </section>
+
+        <!-- Records -->
+        <section id="records">
+
+            <div class="section-heading">
+                <h2>Student Records</h2>
+                <p>Search, edit and delete student information.</p>
+            </div>
+
+            <div class="card">
+
+                <div class="toolbar">
+
+                    <input type="text"
+                           id="search"
+                           placeholder="Search by name, roll or course...">
+
+                    <span>
+                        Total Records:
+                        <strong id="totalStudents">0</strong>
+                    </span>
+
+                </div>
+
+                <div class="table-wrapper">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Roll No.</th>
+                                <th>Course</th>
+                                <th>Marks</th>
+                                <th>Percentage</th>
+                                <th>Result</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="studentList">
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- About -->
+        <section id="about">
+
+            <div class="section-heading">
+                <h2>About Project</h2>
+            </div>
+
+            <div class="card about">
+                <h3>StudentHub Management System</h3>
+
+                <p>
+                    StudentHub is a web-based application developed to manage
+                    student information. It allows users to add, update,
+                    delete and search student records. It also calculates
+                    percentage and pass/fail results automatically.
+                </p>
+
+                <div class="technologies">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>JavaScript</span>
+                    <span>Local Storage</span>
+                </div>
+            </div>
+
+        </section>
+
+        <footer>
+            StudentHub © 2026 | Student Management System
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
